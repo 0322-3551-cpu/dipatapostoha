@@ -115,10 +115,10 @@ function LandingPage() {
       <HomeSection />
       <StatisticsSection />
 
-      <section id="history" className="history-info-container">
+       <section id="history" className="history-info-container">
         History content here...
       </section>
-
+      
       <AboutSection />
 
 

@@ -25,6 +25,55 @@ function AboutSection() {
           </p>
         </div>
 
+        {/* TECHNOLOGY STACK */}
+        <div className="techstack-section">
+          <h2 className="techstack-title">Technology Stack</h2>
+          <div className="techstack-container">
+
+            <div className="tech-card">
+              <div className="tech-icon">❤️</div>
+              <h3 className="tech-name">MAX30102</h3>
+              <p className="tech-description">
+                Heart rate sensor for vital signs monitoring
+              </p>
+            </div>
+
+            <div className="tech-card">
+              <div className="tech-icon">⚡</div>
+              <h3 className="tech-name">MPU6050</h3>
+              <p className="tech-description">
+                Motion sensor for movement and activity tracking
+              </p>
+            </div>
+
+            <div className="tech-card">
+              <div className="tech-icon">📶</div>
+              <h3 className="tech-name">ESP32</h3>
+              <p className="tech-description">
+                WiFi-enabled microcontroller for data transmission
+              </p>
+            </div>
+
+            <div className="tech-card">
+              <div className="tech-icon">🧠</div>
+              <h3 className="tech-name">AI Analytics</h3>
+              <p className="tech-description">
+                Isolation Forest algorithm for anomaly detection
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        {/* COMMUNITY CARD */}
+        <div className="community-card">
+          <h3 className="community-title">🌐 Join the StudPulse Community</h3>
+          <p className="community-text">
+            We're constantly improving StudPulse to better serve student health and wellness.
+            Connect with us to share feedback, report issues, or learn more about our technology.  Join the StudPulse Community!
+          </p>
+        </div>
+
       </div>
     </section>
   );
